@@ -1,4 +1,4 @@
-name: task1_profile
+name: task1
 description: Simple user profile UI
 publish_to: "none"
 environment:
@@ -8,6 +8,10 @@ dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
 
 flutter:
   uses-material-design: true
